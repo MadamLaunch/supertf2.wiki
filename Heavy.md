@@ -32,7 +32,7 @@
 
 * Spin-up time is 20% faster than new baseline
 
-## Secondary Weapons (Shotguns)
+## Shotguns
 
 * Baseline damage for all shotguns is doubled
 
