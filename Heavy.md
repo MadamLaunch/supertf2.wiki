@@ -1,4 +1,4 @@
-# Core Changes
+## Core Changes
 
 * Base movement speed increased to 100%
   * All miniguns reduce movement speed back to standard 77%
