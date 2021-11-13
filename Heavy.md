@@ -58,7 +58,7 @@
 
 ### Gloves of Running Urgently
 
-* Movement speed while active reduced to 20% (359 HU/s with baseline movement increase)
+* Movement speed while active reduced to 20% from 33% (359 HU/s with baseline movement increase)
 * 80% less damage
 * 100% slower switch-from speed
 * No longer lowers maximum health while active
